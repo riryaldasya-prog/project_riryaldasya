@@ -1,5 +1,5 @@
 <!-- resources/views/auth/login.blade.php -->
-@extends('layouts.app')
+@extends('layouts.guest')
 
 @section('title', 'Login')
 
